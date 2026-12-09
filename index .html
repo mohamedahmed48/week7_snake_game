@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>🐍 Snake</h1>
+    <p class="hint">Eat the food. Don't hit the walls or yourself!</p>
+
+    <div class="topbar">
+      <span class="score">Score: <span id="score">0</span></span>
+      <span class="score">Best: <span id="best">0</span></span>
+    </div>
+
+    <canvas id="gameCanvas" width="400" height="400" aria-label="Snake game board"></canvas>
+
+    <div class="controls">
+      <button id="startBtn" type="button">Start Game</button>
+      <button id="pauseBtn" type="button">Pause</button>
+    </div>
+    <p class="help">Use the arrow keys to move. Press Space to pause.</p>
+  </main>
+
+  <div class="overlay" id="gameOverlay" hidden>
+    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="overTitle">
+      <h2 id="overTitle">Game Over!</h2>
+      <p>Your score: <strong id="finalScore">0</strong></p>
+      <button id="restartBtn" type="button">Play Again</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
